@@ -1,16 +1,17 @@
 {
   "version": 1,
   "repository_id": 975956311,
-  "checkpoint_id": "onboarding",
-  "verified_at": "2026-11-19T11:53:19.556Z",
-  "foundation": "FOUNDATION_REQUIRED",
-  "actor_kind": "unknown",
-  "attribution": "UNVERIFIED",
+  "checkpoint_id": "foundation_projek_akhir1_20261122",
+  "verified_at": "2026-11-22T11:50:37.618Z",
+  "foundation": "DOCUMENTED",
+  "actor_kind": "ai_generated",
+  "attribution": "AI_AUTHORED_CLAIM",
   "evidence": [
     {
-      "kind": "commit",
       "repository_id": 975956311,
-      "commit": "ce6abaf64834148e45c05ae36d04d8e331195b65"
+      "kind": "source",
+      "path": "pubspec.yaml",
+      "commit": "dac439528fa1e1f77bb47befb86c5a91eafe3843"
     }
   ]
 }

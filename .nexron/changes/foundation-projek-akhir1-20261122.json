@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "foundation-projek-akhir1-20261122",
+  "what": "Document source-observed repository foundation and limitations",
+  "why": "Previous Nexron onboarding omitted project-specific evidence",
+  "risks": "Starter README/manifest is not proof of real mobile features, Supabase initialization, signed Android/iOS release, tested login, or production use.",
+  "goal_impact": "Improve audit traceability without altering app features or data",
+  "actor_kind": "ai_generated",
+  "evidence": [
+    {
+      "repository_id": 975956311,
+      "kind": "source",
+      "path": "pubspec.yaml",
+      "commit": "dac439528fa1e1f77bb47befb86c5a91eafe3843"
+    }
+  ],
+  "decision_id": "NXR-FOUNDATION-20261122-PROJEK-AKHIR1"
+}
